@@ -1,0 +1,24 @@
+# Gradle & local tooling
+.gradle/
+.gradle-home/
+.tools/
+build/
+out/
+
+# Local Paper dev server
+run-server/
+
+# Java / JVM artifacts
+*.class
+*.log
+hs_err_pid*
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db

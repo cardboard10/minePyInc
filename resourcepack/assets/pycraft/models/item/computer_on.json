@@ -1,0 +1,6 @@
+{
+  "parent": "pycraft:item/computer_off",
+  "textures": {
+    "north": "pycraft:item/computer_front_on"
+  }
+}

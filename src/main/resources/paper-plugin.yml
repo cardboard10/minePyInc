@@ -1,0 +1,6 @@
+name: PyCraft
+version: '0.1.0'
+main: com.pycraft.PyCraftPlugin
+api-version: '1.21.11'
+description: ComputerCraft-inspired programmable computers running MicroPython for vanilla 1.21.11 clients.
+authors: [PyCraft]
